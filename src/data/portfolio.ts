@@ -30,9 +30,9 @@ export const PERSONAL_INFO: PersonalInfo = {
     "I am an Information Technology undergraduate at SLIIT with a strong focus on Full Stack Development. My work centers on bridging clean, responsive user interfaces with reliable backend architectures.",
     "I enjoy breaking down complex problems into practical software solutions, writing maintainable code, and continuously exploring modern web technologies, APIs, and database systems.",
   ],
-  // Replace with your actual email address and CV file path in /public
+  // Replace with your actual email address.
   email: "pasindu.chamikara@example.com",
-  cvUrl: "/Pasindu_Chamikara_CV.pdf",
+  cvUrl: "/Pasindu%20Gunasekara.pdf",
   github: "https://github.com/pasindu-chamikara",
   linkedin: "https://linkedin.com/in/pasindu-chamikara",
   existingPortfolio: "https://pasindu-chamikara.github.io/My-Portfolio-/",
@@ -195,6 +195,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     myContribution:
       "Focused on developing the Ride Service microservice and its ride-related backend functionality.",
+    imageUrl: "/ridelink.jpeg",
     githubUrl:
       "https://github.com/IT24104116/RideLink-Backend-Microservices.git",
     accentFrom: "#00E5D4",
@@ -228,6 +229,7 @@ export const PROJECTS: ProjectItem[] = [
       "Role-based access",
     ],
     status: "In Progress",
+    imageUrl: "/saas.png",
     githubUrl:
       "https://github.com/pasindu-chamikara/Customer-Support-Project-Management-System",
     liveUrl: "https://customer-support-project-management.vercel.app/",
@@ -244,6 +246,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: "Full-Stack Web Application",
     featured: true,
     technologies: ["Next.js", "React", "TypeScript", "Firebase"],
+    imageUrl: "/halobite.png",
     githubUrl: "https://github.com/pasindu-chamikara/Halo-Bites.git",
     liveUrl: "https://halo-bites.vercel.app/",
     accentFrom: "#00E5D4",
@@ -348,6 +351,7 @@ export const PROJECTS: ProjectItem[] = [
       "Estimated clothing size suggestions",
     ],
     githubUrl: "https://github.com/pasindu-chamikara/Size-Calculator-.git",
+    imageUrl: "/sizecalculater%20.png",
     liveUrl: "https://size-calculator-six.vercel.app/",
     accentFrom: "#00E5D4",
     accentTo: "#00BFAF",
@@ -375,6 +379,7 @@ export const PROJECTS: ProjectItem[] = [
       "Admin dashboard",
     ],
     githubUrl: "https://github.com/pasindu-chamikara/Paws-Claws.git",
+    imageUrl: "/pawsclaws.png",
     liveUrl: "https://paws-claws-phi.vercel.app/",
     accentFrom: "#00BFAF",
     accentTo: "#00E5D4",
@@ -395,6 +400,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     githubUrl:
       "https://github.com/pasindu-chamikara/Lucky-Balls-Premium-Gold-Plated-Jewelry",
+    imageUrl: "/luckyballs%20.png",
     liveUrl: "https://lucky-balls-premium-gold-plated-jew.vercel.app/",
     accentFrom: "#00E5D4",
     accentTo: "#0B1F30",
@@ -421,6 +427,7 @@ export const PROJECTS: ProjectItem[] = [
       "UI and quality improvements",
     ],
     githubUrl: "https://github.com/pasindu-chamikara/MoodLift-Clothing.git",
+    imageUrl: "/moodlift.png",
     liveUrl: "http://mood-lift-clothing-two.vercel.app",
     accentFrom: "#00BFAF",
     accentTo: "#071827",
@@ -441,6 +448,7 @@ export const PROJECTS: ProjectItem[] = [
       "Separate admin login",
     ],
     githubUrl: "https://github.com/pasindu-chamikara/Yala-Safari-Tours",
+    imageUrl: "/yala.png",
     liveUrl: "https://yala-safari-tours.vercel.app/",
     secondaryLinks: [
       {
