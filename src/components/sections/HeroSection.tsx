@@ -189,15 +189,6 @@ export function HeroSection() {
             >
               <LinkedInIcon className="h-4 w-4" />
             </a>
-            <a
-              href={PERSONAL_INFO.existingPortfolio}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Developer Portfolio"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/5 bg-[#061a26]/90 text-slate-100 transition-all hover:-translate-y-0.5 hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
-            >
-              <Code2 className="h-4 w-4" />
-            </a>
           </motion.div>
 
           {/* Education Card */}

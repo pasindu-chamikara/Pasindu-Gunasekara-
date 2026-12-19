@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Search, X } from "lucide-react";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import type { ProjectCategory, ProjectItem } from "@/types/portfolio";
 
@@ -13,7 +12,6 @@ type ActiveCategory = ProjectCategory | "All";
 
 export function ProjectBrowser({ projects }: ProjectBrowserProps) {
   const [activeCategory, setActiveCategory] = useState<ActiveCategory>("All");
-  const [searchQuery, setSearchQuery] = useState("");
 
   const categories: ActiveCategory[] = [
     "All",
@@ -21,33 +19,15 @@ export function ProjectBrowser({ projects }: ProjectBrowserProps) {
   ];
 
   const filteredProjects = useMemo(() => {
-    const query = searchQuery.trim().toLocaleLowerCase();
-
-    return projects.filter((project) => {
-      const matchesCategory =
-        activeCategory === "All" || project.category === activeCategory;
-      const searchableContent = [
-        project.title,
-        project.summary,
-        project.description,
-        project.category,
-        project.projectType,
-        project.academicYear,
-        project.myContribution,
-        project.status,
-        ...(project.keyFeatures ?? []),
-        ...project.technologies,
-      ]
-        .join(" ")
-        .toLocaleLowerCase();
-
-      return matchesCategory && searchableContent.includes(query);
-    });
-  }, [activeCategory, projects, searchQuery]);
+    return projects.filter(
+      (project) =>
+        activeCategory === "All" || project.category === activeCategory,
+    );
+  }, [activeCategory, projects]);
 
   return (
     <>
-      <div className="mb-8 flex flex-col gap-5 rounded-3xl border border-black/8 bg-black/[0.02] p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between dark:border-white/8 dark:bg-white/[0.025]">
+      <div className="mb-8 rounded-3xl border border-black/8 bg-black/[0.02] p-4 sm:p-5 dark:border-white/8 dark:bg-white/[0.025]">
         <div
           className="flex flex-wrap gap-2"
           role="group"
@@ -72,31 +52,6 @@ export function ProjectBrowser({ projects }: ProjectBrowserProps) {
             );
           })}
         </div>
-
-        <label className="relative block w-full lg:max-w-sm">
-          <span className="sr-only">Search projects by name or technology</span>
-          <Search
-            aria-hidden="true"
-            className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-slate-400"
-          />
-          <input
-            type="search"
-            value={searchQuery}
-            onChange={(event) => setSearchQuery(event.target.value)}
-            placeholder="Search projects or technologies"
-            className="h-11 w-full rounded-full border border-black/10 bg-white pr-11 pl-11 text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-500 focus:border-[var(--accent-primary)]/60 focus:ring-2 focus:ring-[var(--accent-primary)]/15 dark:border-white/10 dark:bg-[#071724]/80 dark:text-white dark:placeholder:text-slate-500"
-          />
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => setSearchQuery("")}
-              aria-label="Clear project search"
-              className="absolute top-1/2 right-3 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-[var(--accent-primary)]"
-            >
-              <X aria-hidden="true" className="h-4 w-4" />
-            </button>
-          )}
-        </label>
       </div>
 
       <p className="mb-5 text-sm text-slate-600 dark:text-slate-400" aria-live="polite">
@@ -113,20 +68,17 @@ export function ProjectBrowser({ projects }: ProjectBrowserProps) {
       ) : (
         <div className="rounded-3xl border border-black/10 bg-black/[0.02] px-6 py-14 text-center dark:border-white/10 dark:bg-white/[0.025]">
           <h2 className="text-lg font-semibold text-slate-900 dark:text-white">
-            No projects match your search
+            No projects in this category
           </h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-            Try a different name, technology, or category.
+            Try selecting a different category.
           </p>
           <button
             type="button"
-            onClick={() => {
-              setActiveCategory("All");
-              setSearchQuery("");
-            }}
+            onClick={() => setActiveCategory("All")}
             className="mt-5 rounded-full border border-[var(--accent-primary)]/40 px-4 py-2 text-sm font-semibold text-[var(--accent-primary)] transition-colors hover:bg-[var(--accent-primary)]/10"
           >
-            Clear filters
+            Show all projects
           </button>
         </div>
       )}

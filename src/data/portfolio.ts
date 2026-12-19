@@ -35,7 +35,6 @@ export const PERSONAL_INFO: PersonalInfo = {
   cvUrl: "/Pasindu%20Gunasekara.pdf",
   github: "https://github.com/pasindu-chamikara",
   linkedin: "https://linkedin.com/in/pasindu-chamikara",
-  existingPortfolio: "https://pasindu-chamikara.github.io/My-Portfolio-/",
 };
 
 export const ABOUT_HIGHLIGHTS = [

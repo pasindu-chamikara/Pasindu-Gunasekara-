@@ -51,15 +51,6 @@ export function ContactSection() {
                   <Mail className="h-4 w-4" />
                   Send an Email
                 </a>
-                <a
-                  href={PERSONAL_INFO.existingPortfolio}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white/60 px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[var(--accent-primary)] dark:border-white/10 dark:bg-white/5 dark:text-slate-100"
-                >
-                  Previous Portfolio
-                  <ArrowUpRight className="h-4 w-4" />
-                </a>
               </div>
             </div>
 

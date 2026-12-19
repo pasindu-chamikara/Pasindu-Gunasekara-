@@ -78,5 +78,4 @@ export interface PersonalInfo {
   cvUrl: string;
   github: string;
   linkedin: string;
-  existingPortfolio: string;
 }
