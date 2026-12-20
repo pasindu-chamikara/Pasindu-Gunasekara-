@@ -106,7 +106,7 @@ export function ContactSection() {
                       LinkedIn
                     </p>
                     <p className="text-sm font-medium text-slate-900 dark:text-white">
-                      linkedin.com/in/pasindu-chamikara
+                      linkedin.com/in/pasindu-gunasekara-5a4920397
                     </p>
                   </div>
                 </div>
